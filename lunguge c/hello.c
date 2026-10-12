@@ -1,5 +1,5 @@
 #include <stdio.h>
-#include <Cs50.h> // أضف هذا السطر
+#include <cs50.h>
 
 int main(void)
 {
@@ -9,5 +9,10 @@ int main(void)
 
     printf("hello, %s \n", answer);
 
-    
+
+        printf("hello world\n");
+                    return 0;
+
+
 }
+
