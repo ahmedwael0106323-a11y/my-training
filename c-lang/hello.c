@@ -1,0 +1,12 @@
+#include <stdio.h>
+#include "cs50.h"   
+int main (void)
+{
+     string name = get_string("what is your name? ");
+    printf("hello, %s\n", name);
+
+    for (int i = 0; i < 3; i++)
+    {
+        printf("hello, %s\n", name);
+    }
+}
