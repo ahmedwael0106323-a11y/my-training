@@ -1,0 +1,6 @@
+names = ["ahmed", "mojamed", "ali"]
+name = input("what is your name: ")
+if name in names :
+print ("found")
+else :
+print ("not found")

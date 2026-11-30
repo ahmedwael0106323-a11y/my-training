@@ -1,0 +1,36 @@
+#include <stdio.h>
+#include <string.h>
+
+int main(void)
+{
+    char *names[] = {"ahmed", "mojamed", "ali"};
+    int count = sizeof(names) / sizeof(names[0]);
+
+    char name[100];
+    printf("what is your name: ");
+    if (scanf("%99s", name) != 1)
+    {
+        return 1;
+    }
+
+    int found = 0;
+    for (int i = 0; i < count; i++)
+    {
+        if (strcmp(names[i], name) == 0)
+        {
+            found = 1;
+            break;
+        }
+    }
+
+    if (found)
+    {
+        printf("found\n");
+    }
+    else
+    {
+        printf("not found\n");
+    }
+
+    return 0;
+}
