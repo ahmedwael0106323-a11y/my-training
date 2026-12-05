@@ -2,7 +2,7 @@
 #include <vector>
 #include <algorithm>
 using namespace std;
-
+// int array = []
 int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
@@ -37,4 +37,4 @@ int main() {
     cout << total_effort << "\n";
 
     return 0;
-}
+} // solved with gemini -- 900 -- 
