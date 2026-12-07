@@ -10,5 +10,7 @@ with open ("favorite.csv", "r") as file:
 
     for row in read:
         favorite = row {""}
-
         
+
+
+    
