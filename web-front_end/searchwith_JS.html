@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>search</title>
+</head>
+<body>
+    <form id="search-form">
+        <input id="name-input" autocomplete="off" autofocus placeholder="Enter name" type="text" required>
+        <button type="submit">Search</button>
+    </form>
+
+    <script>
+        document.querySelector('form').addEventListener('submit', function(event) {
+            event.preventDefault();
+            const name = document.querySelector('#name-input').value.trim();
+            if (name) {
+                alert('Hello ' + name);
+            }
+        });
+    </script>
+</body>
+</html>
