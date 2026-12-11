@@ -1,0 +1,15 @@
+{%extends "layout.html"%}
+
+{%block body %}
+    <h1> Resigter</h1>
+    <form action="/register" method="post">
+        <input type="text" autocomplete="off"  autofocus name="name" placeholder="Enter a name">
+        <select name = "sport">
+            <option  disabled selected value=""> choose sport </option>
+            {% for sport in sport %}
+                <option value="{{ sport }}"> {{sport}} </option>
+            {% endfor %}
+        </select>
+        <button type="submit">submit</button>
+    </form>
+{% endblock %}    
