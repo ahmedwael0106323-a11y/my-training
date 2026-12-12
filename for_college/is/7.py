@@ -1,34 +1,34 @@
-# # tuple1 = ("apple", "banana", "cherry")
-# # tuple2 = ("orange",)
-# # tuple1 = tuple1 + tuple2
-# # print(tuple1)
+# tuple1 = ("apple", "banana", "cherry")
+# tuple2 = ("orange",)
+# tuple1 = tuple1 + tuple2
+# print(tuple1)
 
-# colors = ("red", "green", "blue")
-# c1, c2, c3 = colors
-# print(c1, c2, c3)    # for tuple Red Green Blue
+colors = ("red", "green", "blue")
+c1, c2, c3 = colors
+print(c1, c2, c3)    # for tuple Red Green Blue
  
-# colors = ["Red", "Green", "Blue"]
-# c1, c2, c3 = colors
-# print(c1, c2, c3)   # for list Red Green Blue
+colors = ["Red", "Green", "Blue"]
+c1, c2, c3 = colors
+print(c1, c2, c3)   # for list Red Green Blue
 
-# mydict = {
-#     "name" : "ahmed",
-#     "age" : 19,
-#     "courses": ["IS", "PL1"]
-# }
-# mydict ["name"] = "mahmoud"
-# mydict.update({"grade": "A"})
-# mydict.pop("age")
-# print(mydict)
+mydict = {
+    "name" : "ahmed",
+    "age" : 19,
+    "courses": ["IS", "PL1"]
+}
+mydict ["name"] = "mahmoud"
+mydict.update({"grade": "A"})
+mydict.pop("age")
+print(mydict)
 
-# mydict = {
-#     "name" : "Ahmed",
-#     "age" : 19,
-#     "courses": ["ccna", "cs50"]
-# }
+mydict = {
+    "name" : "Ahmed",
+    "age" : 19,
+    "courses": ["ccna", "cs50"]
+}
 
-# for key , value in mydict.items():
-#     print(key, ":", value)
+for key , value in mydict.items():
+    print(key, ":", value)
 
 ###################################
 
