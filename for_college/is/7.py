@@ -1,7 +1,7 @@
-# tuple1 = ("apple", "banana", "cherry")
-# tuple2 = ("orange",)
-# tuple1 = tuple1 + tuple2
-# print(tuple1)
+tuple1 = ("apple", "banana", "cherry")
+tuple2 = ("orange",)
+tuple1 = tuple1 + tuple2
+print(tuple1)
 
 colors = ("red", "green", "blue")
 c1, c2, c3 = colors

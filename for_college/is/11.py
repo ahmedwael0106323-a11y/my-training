@@ -1,37 +1,37 @@
-# #a, b = map(int, input().split())
+#a, b = map(int, input().split())
 
-# p = "ahmed mahmoud".split()
-# print(p)  
+p = "ahmed mahmoud".split()
+print(p)  
 
-# def myfun(x, y=50):   # x , y = 50 , 50
-#     print("x:", x)
-#     print("y:", y)
+def myfun(x, y=50):   # x , y = 50 , 50
+    print("x:", x)
+    print("y:", y)
 
-# myfun(10)
-
-
-# def info(name, role):
-#     print ("named :", name  , "  -   role :", role)
-# info (name = "Ahmed" , role = "cybersecurity")
+myfun(10)
 
 
-# def merge_lists(list1, list2):
-#     result_list = [] # create empty list
+def info(name, role):
+    print ("named :", name  , "  -   role :", role)
+info (name = "Ahmed" , role = "cybersecurity")
 
-#     for num in list1:
-#         if num % 2 != 0:
-#             result_list.append(num)
 
-#     for num in list2:
-#         if num % 2 == 0:
-#             result_list.append(num)
+def merge_lists(list1, list2):
+    result_list = [] # create empty list
 
-#     return result_list
+    for num in list1:
+        if num % 2 != 0:
+            result_list.append(num)
 
-# list1 = [10, 20, 23, 11, 17]
-# list2= [12, 43, 24, 36, 13]
+    for num in list2:
+        if num % 2 == 0:
+            result_list.append(num)
 
-# print(merge_lists(list1, list2))
+    return result_list
+
+list1 = [10, 20, 23, 11, 17]
+list2= [12, 43, 24, 36, 13]
+
+print(merge_lists(list1, list2))
 ############################################
 
 def merge_lists(list1, list2):
