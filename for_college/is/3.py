@@ -1,16 +1,16 @@
-# grade = float(input("Enter student grade: "))
+grade = float(input("Enter student grade: "))
 
-# if grade >= 80:
-#     print("Good")
+if grade >= 80:
+    print("Good")
 
-# elif grade >= 90:
-#     print("Very Good")
+elif grade >= 90:
+    print("Very Good")
 
-# elif grade >= 100:
-#     print("Excellent")
+elif grade >= 100:
+    print("Excellent")
 
-# else:
-#     print("Invalid grade")
+else:
+    print("Invalid grade")
 
 
 grade = float(input("Enter student grade: "))
