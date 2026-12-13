@@ -4,8 +4,8 @@ y = zip(names, scores)
 for i, (key, value) in enumerate( y , start=1):
     print(f"{i}. {key} - {value}")
 
-enumerate(zip(), start = 1) for enumarate
-zip (names , scores) to marage two list to male a tuple
+enumerate(zip(), start = 1) #for enumarate
+zip (names , scores) #to marage two list to male a tuple
 
 nums = [3, 1, 3, 2, 1, 5]
 unique = set(nums)
