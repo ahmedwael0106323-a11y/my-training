@@ -1,16 +1,16 @@
-// #include <stdio.h>
+#include <stdio.h>
 
-// int main() {
-//     int a, b;
-//     scanf("%d %d", &a, &b); // Example: 10 25
+int main() {
+    int a, b;
+    scanf("%d %d", &a, &b); // Example: 10 25
 
-//     a = a + b; // a = 35
-//     b = a - b; // b = 35 - 25 = 10 (original a)
-//     a = a - b; // a = 35 - 10 = 25 (original b)
+    a = a + b; // a = 35
+    b = a - b; // b = 35 - 25 = 10 (original a)
+    a = a - b; // a = 35 - 10 = 25 (original b)
 
-//     printf("After swap: a = %d, b = %d\n", a, b);
-//     return 0;
-// }
+    printf("After swap: a = %d, b = %d\n", a, b);
+    return 0;
+}
 
 
 #include <stdio.h>
@@ -29,7 +29,8 @@ int main() {
 
 #include <stdio.h>
 
-int main() {
+int main()
+{
     float f;
     double d;
     long long ll = 1234567890123LL;
