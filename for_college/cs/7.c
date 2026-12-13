@@ -44,3 +44,19 @@ int main()
         printf("Not Prime\n");
     return 0;
 }
+
+
+void swap(int *a, int *b) 
+{
+    int temp = *a; // Dereference pointer a to get value of x
+    *a = *b;       // Write value of y into x's memory address
+    *b = temp;     // Write original x into y's memory address
+}
+
+int main() 
+{
+    int x = 5, y = 9;
+    swap(&x, &y); // Pass memory addresses using &
+    printf("After swap: x = %d, y = %d\n", x, y);
+    return 0;
+}
